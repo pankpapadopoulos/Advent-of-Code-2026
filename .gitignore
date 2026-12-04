@@ -1,0 +1,36 @@
+# Compiled binaries & executables
+*.exe
+*.out
+*.app
+
+# C/C++ object, dependency, library, and debug files
+*.o
+*.obj
+*.d
+*.gch
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.so
+*.dylib
+*.dll
+*.dSYM/
+build/
+
+# VS Code local config (contains machine-specific compiler/debugger paths)
+.vscode/
+
+# Advent of Code puzzle inputs (AoC asks not to publish inputs publicly;
+# delete or comment this out if your repo is private and you want to commit them)
+input.txt
+
+# OS & editor temp files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
